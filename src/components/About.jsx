@@ -8,7 +8,7 @@ function About() {
           <p className="eyebrow">ABOUT ME</p>
 
           <h2>
-            Learning by building.
+            Learning by building. Engineering with purpose.
           </h2>
         </div>
 
@@ -16,33 +16,55 @@ function About() {
 
           <div className="about-intro">
             <p>
-              I'm Vinit Pansare, an MCA student focused on
-              building a career in Machine Learning and
-              AI Engineering.
+              I'm Vinit Pansare, an MCA student and aspiring
+              Generative AI Engineer passionate about building
+              intelligent systems that solve real-world problems.
             </p>
           </div>
 
           <div className="about-text">
 
             <p>
-              My approach is hands-on. I learn a concept,
-              build something with it, understand the
-              engineering decisions behind it, and document
-              what I learn.
+              My engineering approach is driven by curiosity,
+              experimentation and practical implementation.
+              I believe in understanding how AI systems work
+              internally rather than simply using existing tools.
             </p>
 
             <p>
-              I've worked on practical projects involving
-              classical machine learning, natural language
-              processing, FastAPI, databases and
-              retrieval-augmented generation systems.
+              I have hands-on experience developing
+              Retrieval-Augmented Generation applications,
+              integrating Large Language Models, implementing
+              semantic search with vector stores, and building
+              AI-powered backend services using Python and FastAPI.
             </p>
 
             <p>
-              I'm currently expanding into deep learning
-              with PyTorch while continuing to explore
-              Transformers, RAG and production-oriented
-              AI applications.
+              My projects include PaapPunyaAI, a context-grounded
+              Generative AI application, and the Intelligent
+              Complaint Management System, an award-winning
+              machine learning application designed to solve
+              real-world campus problems.
+            </p>
+
+            <p>
+              My technical interests include RAG architecture,
+              retrieval optimization, prompt engineering,
+              structured LLM outputs, Machine Learning and
+              AI application deployment.
+            </p>
+
+            <p>
+              I'm currently expanding my knowledge of LangGraph,
+              Agentic AI and advanced RAG architectures, with
+              the long-term goal of building reliable and
+              scalable AI products.
+            </p>
+
+            <p>
+              I'm open to internship and entry-level opportunities
+              in Generative AI, Machine Learning and AI Engineering,
+              where I can contribute, learn and grow as an engineer.
             </p>
 
           </div>
