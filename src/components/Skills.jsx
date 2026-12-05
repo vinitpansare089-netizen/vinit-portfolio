@@ -1,39 +1,71 @@
 const skills = {
-  Languages: ["Python", "Java", "JavaScript"],
+  "Generative AI": [
+    "LangChain",
+    "LLM Integration",
+    "RAG",
+    "Prompt Engineering",
+    "LCEL",
+    "Structured Output",
+    "Groq",
+    "Ollama",
+  ],
+
+  "NLP & Retrieval Engineering": [
+    "Semantic Search",
+    "Vector Embeddings",
+    "FAISS",
+    "Sentence Transformers",
+    "Retrieval Optimization",
+    "Metadata Filtering",
+    "TF-IDF",
+    "Hugging Face",
+  ],
 
   "Machine Learning": [
     "Scikit-learn",
     "XGBoost",
+    "Logistic Regression",
+    "Random Forest",
+    "Model Evaluation",
     "Pandas",
     "NumPy",
-    "TF-IDF",
   ],
 
   "Deep Learning": [
     "PyTorch",
     "Neural Networks",
     "CNN",
+    "Transformers (Fundamentals)",
   ],
 
-  "Generative AI": [
-    "Transformers",
-    "Sentence Transformers",
-    "RAG",
-    "FAISS",
-    "Ollama",
-  ],
-
-  Backend: [
+  "Backend & Databases": [
     "FastAPI",
     "REST APIs",
+    "Pydantic",
     "MongoDB",
   ],
 
-  Tools: [
+  "Programming Languages": [
+    "Python",
+    "Java",
+    "JavaScript",
+  ],
+
+  "Development & Deployment": [
     "Git",
     "GitHub",
     "Docker",
-    "Hugging Face",
+    "Render",
+    "Vercel",
+    "React",
+    "Vite",
+  ],
+
+  "Currently Learning": [
+    "LangGraph",
+    "Agentic AI",
+    "Advanced RAG",
+    "RAG Evaluation",
   ],
 };
 
@@ -46,12 +78,13 @@ function Skills() {
           <p className="eyebrow">TECHNICAL SKILLS</p>
 
           <h2>
-            Tools I work with.
+            My AI engineering toolkit.
           </h2>
 
           <p>
-            Technologies I use to build, train, deploy and
-            experiment with machine-learning and AI systems.
+            Technologies and engineering concepts I use to build
+            intelligent, context-aware AI applications, machine
+            learning systems and end-to-end backend solutions.
           </p>
         </div>
 
