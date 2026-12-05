@@ -20,6 +20,23 @@ function ProjectCard({ project, number }) {
         {project.description}
       </p>
 
+      {/* Project Highlights */}
+      {project.highlights?.length > 0 && (
+        <div className="project-highlights">
+
+          <h4>Key Highlights</h4>
+
+          <ul>
+            {project.highlights.map((highlight) => (
+              <li key={highlight}>
+                {highlight}
+              </li>
+            ))}
+          </ul>
+
+        </div>
+      )}
+
       {/* Technology Stack */}
       <div className="tech-list">
         {project.tech.map((technology) => (
@@ -34,7 +51,7 @@ function ProjectCard({ project, number }) {
 
         {project.stars !== undefined && (
           <span>
-            ★ {project.stars}
+            &#9733; {project.stars}
           </span>
         )}
 
@@ -52,24 +69,24 @@ function ProjectCard({ project, number }) {
 
       </div>
 
-      {/* Links */}
+      {/* Project Links */}
       <div className="project-links">
 
         <a
           href={project.github}
           target="_blank"
-          rel="noreferrer"
+          rel="noopener noreferrer"
         >
-          GitHub ↗
+          GitHub &nearr;
         </a>
 
         {project.demo && (
           <a
             href={project.demo}
             target="_blank"
-            rel="noreferrer"
+            rel="noopener noreferrer"
           >
-            Live Demo ↗
+            {project.demoLabel || "View Demo"} &nearr;
           </a>
         )}
 
