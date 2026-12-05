@@ -11,19 +11,25 @@ function Learning() {
           </p>
 
           <h2>
-            PyTorch → Deep Learning
+            LangGraph &rarr; Agentic AI
           </h2>
 
           <p className="learning-path">
-            Tensors → Autograd → Neural Networks →
-            Training → CNNs → Transformers
+            LangGraph Fundamentals &rarr; Stateful Workflows &rarr;
+            Tool Calling &rarr; AI Agents &rarr;
+            Multi-Agent Systems &rarr; Agentic RAG
+          </p>
+
+          <p className="learning-path">
+            Also exploring Advanced RAG, LLM Evaluation,
+            AI System Design and Production Optimization.
           </p>
 
         </div>
 
         <div className="learning-status">
           <span className="status-dot"></span>
-          Building
+          Learning & Building
         </div>
 
       </div>
