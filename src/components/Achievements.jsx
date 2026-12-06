@@ -38,7 +38,6 @@ function Achievements() {
         </p>
       </div>
 
-
       <div className="achievement-grid">
 
         {achievements.map((achievement) => (
