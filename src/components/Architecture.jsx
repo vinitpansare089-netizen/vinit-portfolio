@@ -214,7 +214,7 @@ function Architecture() {
           target="_blank"
           rel="noopener noreferrer"
         >
-          Explore Source Code &nearr;
+          Explore Source Code &#8599;
         </a>
 
       </div>
