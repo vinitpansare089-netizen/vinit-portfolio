@@ -1,7 +1,10 @@
 import Navbar from "./components/Navbar";
 import { Analytics } from "@vercel/analytics/react";
+
 import Hero from "./components/Hero";
+import Achievements from "./components/Achievements";
 import Projects from "./components/Projects";
+import Architecture from "./components/Architecture";
 import Skills from "./components/Skills";
 import About from "./components/About";
 import Learning from "./components/Learning";
@@ -13,7 +16,9 @@ function App() {
     <>
       <Navbar />
       <Hero />
+      <Achievements />
       <Projects />
+      <Architecture />
       <Skills />
       <About />
       <Learning />
