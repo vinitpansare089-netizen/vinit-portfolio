@@ -37,7 +37,7 @@ function Achievements() {
           measurable outcomes and real-world achievements.
         </p>
       </div>
-    
+
 
       <div className="achievement-grid">
 
