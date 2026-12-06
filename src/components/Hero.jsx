@@ -28,7 +28,7 @@ function Hero() {
             rel="noreferrer"
             className="button secondary"
           >
-            Resume &nearr;
+            Resume &#8599;
           </a>
 
           <a
@@ -37,7 +37,7 @@ function Hero() {
             rel="noreferrer"
             className="button secondary"
           >
-            GitHub &nearr;
+            GitHub &#8599;
           </a>
         </div>
       </div>
