@@ -77,7 +77,7 @@ function ProjectCard({ project, number }) {
           target="_blank"
           rel="noopener noreferrer"
         >
-          GitHub &nearr;
+          GitHub &#8599;
         </a>
 
         {project.demo && (
@@ -86,7 +86,7 @@ function ProjectCard({ project, number }) {
             target="_blank"
             rel="noopener noreferrer"
           >
-            {project.demoLabel || "View Demo"} &nearr;
+            {project.demoLabel || "View Demo"} &#8599;
           </a>
         )}
 
