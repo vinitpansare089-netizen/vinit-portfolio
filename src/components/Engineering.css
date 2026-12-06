@@ -1,0 +1,385 @@
+/* ========================================
+   ENGINEERING SECTIONS
+======================================== */
+
+.engineering-achievements,
+.engineering-architecture {
+  --engineering-accent: #a78bfa;
+  --engineering-muted: #929292;
+  --engineering-border: #262626;
+  --engineering-surface: #101010;
+
+  width: 100%;
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 90px 40px;
+  box-sizing: border-box;
+}
+
+
+/* ========================================
+   ACHIEVEMENTS
+======================================== */
+
+.achievement-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 20px;
+  margin-top: 40px;
+}
+
+.achievement-card {
+  position: relative;
+  padding: 30px 24px;
+  background: var(--engineering-surface);
+  border: 1px solid var(--engineering-border);
+  border-radius: 14px;
+  transition: border-color 0.25s ease,
+              transform 0.25s ease;
+}
+
+.achievement-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--engineering-accent);
+}
+
+.achievement-value {
+  display: block;
+  font-size: clamp(36px, 4vw, 52px);
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: -2px;
+  color: var(--engineering-accent);
+  margin-bottom: 18px;
+}
+
+.achievement-card h3 {
+  font-size: 16px;
+  font-weight: 500;
+  margin: 0 0 10px;
+  color: #ededed;
+}
+
+.achievement-card p {
+  font-size: 13px;
+  line-height: 1.7;
+  color: var(--engineering-muted);
+  margin: 0;
+}
+
+
+/* ========================================
+   ARCHITECTURE LAYOUT
+======================================== */
+
+.architecture-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr)
+                         minmax(0, 1.2fr);
+  gap: 40px;
+  align-items: start;
+  margin-top: 40px;
+}
+
+.architecture-pipeline {
+  display: flex;
+  flex-direction: column;
+}
+
+.pipeline-item {
+  width: 100%;
+}
+
+
+/* ========================================
+   PIPELINE NODES
+======================================== */
+
+.pipeline-node {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  width: 100%;
+  padding: 20px;
+  text-align: left;
+  font-family: inherit;
+  background: var(--engineering-surface);
+  border: 1px solid var(--engineering-border);
+  border-radius: 10px;
+  color: #ededed;
+  cursor: pointer;
+  transition: background 0.25s ease,
+              border-color 0.25s ease;
+}
+
+.pipeline-node:hover {
+  border-color: #67558e;
+}
+
+.pipeline-node.pipeline-active {
+  background: rgba(167, 139, 250, 0.07);
+  border-color: var(--engineering-accent);
+}
+
+.pipeline-number {
+  color: var(--engineering-accent);
+  font-family: monospace;
+  font-size: 12px;
+}
+
+.pipeline-content {
+  flex: 1;
+  min-width: 0;
+}
+
+.pipeline-content h3 {
+  font-size: 15px;
+  font-weight: 500;
+  margin: 0 0 6px;
+}
+
+.pipeline-content p {
+  font-size: 12px;
+  color: var(--engineering-muted);
+  margin: 0;
+}
+
+.pipeline-arrow {
+  font-size: 18px;
+  color: #666666;
+}
+
+.pipeline-active .pipeline-arrow {
+  color: var(--engineering-accent);
+}
+
+.pipeline-connector {
+  width: 1px;
+  height: 18px;
+  margin: 0 auto;
+  background: #443957;
+}
+
+
+/* ========================================
+   ARCHITECTURE DETAILS
+======================================== */
+
+.architecture-detail {
+  position: sticky;
+  top: 100px;
+  padding: 35px;
+  background: var(--engineering-surface);
+  border: 1px solid var(--engineering-border);
+  border-radius: 14px;
+}
+
+.architecture-detail h3 {
+  font-size: clamp(24px, 3vw, 32px);
+  letter-spacing: -0.8px;
+  font-weight: 600;
+  color: #ededed;
+  margin: 18px 0;
+}
+
+.architecture-technology {
+  display: inline-block;
+  padding: 7px 12px;
+  color: var(--engineering-accent);
+  background: rgba(167, 139, 250, 0.06);
+  border: 1px solid rgba(167, 139, 250, 0.2);
+  border-radius: 5px;
+  font-size: 12px;
+}
+
+.architecture-description {
+  font-size: 15px;
+  line-height: 1.9;
+  color: var(--engineering-muted);
+  margin: 25px 0;
+}
+
+
+/* ========================================
+   INPUT / OUTPUT
+======================================== */
+
+.architecture-io {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: 24px 0;
+  border-top: 1px solid var(--engineering-border);
+  border-bottom: 1px solid var(--engineering-border);
+}
+
+.architecture-io span {
+  font-family: monospace;
+  font-size: 11px;
+  letter-spacing: 1.5px;
+  color: var(--engineering-accent);
+}
+
+.architecture-io p {
+  font-size: 14px;
+  color: #b0b0b0;
+  line-height: 1.6;
+  margin: 8px 0 0;
+}
+
+
+/* ========================================
+   PIPELINE NAVIGATION
+======================================== */
+
+.architecture-navigation {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-top: 28px;
+}
+
+.architecture-navigation button {
+  font-family: inherit;
+  font-size: 12px;
+  padding: 10px 14px;
+  background: transparent;
+  color: #b0b0b0;
+  border: 1px solid var(--engineering-border);
+  border-radius: 6px;
+  cursor: pointer;
+  transition: border-color 0.2s ease,
+              color 0.2s ease;
+}
+
+.architecture-navigation button:hover:not(:disabled) {
+  color: var(--engineering-accent);
+  border-color: var(--engineering-accent);
+}
+
+.architecture-navigation button:disabled {
+  opacity: 0.3;
+  cursor: not-allowed;
+}
+
+.architecture-navigation span {
+  color: #777777;
+  font-family: monospace;
+  font-size: 12px;
+}
+
+.pipeline-node:focus-visible,
+.architecture-navigation button:focus-visible {
+  outline: 2px solid var(--engineering-accent);
+  outline-offset: 4px;
+}
+
+
+/* ========================================
+   ARCHITECTURE FOOTER
+======================================== */
+
+.architecture-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-top: 30px;
+  padding-top: 20px;
+  border-top: 1px solid var(--engineering-border);
+}
+
+.architecture-footer span {
+  font-family: monospace;
+  font-size: 12px;
+  color: #777777;
+}
+
+.architecture-footer a {
+  font-size: 13px;
+  color: var(--engineering-accent);
+  text-decoration: none;
+}
+
+.architecture-footer a:hover {
+  text-decoration: underline;
+}
+
+
+/* ========================================
+   RESPONSIVE DESIGN
+======================================== */
+
+@media (max-width: 1024px) {
+  .achievement-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .architecture-layout {
+    gap: 24px;
+  }
+
+  .architecture-detail {
+    padding: 24px;
+  }
+}
+
+@media (max-width: 768px) {
+  .engineering-achievements,
+  .engineering-architecture {
+    padding: 60px 20px;
+  }
+
+  .architecture-layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .architecture-detail {
+    position: static;
+  }
+
+  .achievement-card {
+    padding: 24px 18px;
+  }
+
+  .achievement-grid {
+    gap: 12px;
+  }
+
+  .architecture-footer {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+@media (max-width: 420px) {
+  .achievement-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .pipeline-node {
+    padding: 16px;
+    gap: 12px;
+  }
+
+  .architecture-detail {
+    padding: 20px;
+  }
+
+  .architecture-navigation button {
+    padding: 8px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .achievement-card,
+  .pipeline-node,
+  .architecture-navigation button {
+    transition: none;
+  }
+
+  .achievement-card:hover {
+    transform: none;
+  }
+}
