@@ -221,6 +221,7 @@ function Architecture() {
 
     </section>
   );
+  
 }
 
 export default Architecture;
