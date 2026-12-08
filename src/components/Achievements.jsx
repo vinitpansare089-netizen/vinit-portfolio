@@ -60,7 +60,6 @@ function Achievements() {
       </div>
 
     </section>
-
   );
 }
 
