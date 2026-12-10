@@ -220,9 +220,9 @@ function Architecture() {
       </div>
 
     </section>
-  );
-}
 
+);
+}
 
 
 export default Architecture;
