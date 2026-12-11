@@ -221,7 +221,7 @@ function Architecture() {
 
     </section>
 
-);
+  );
 
 }
 
